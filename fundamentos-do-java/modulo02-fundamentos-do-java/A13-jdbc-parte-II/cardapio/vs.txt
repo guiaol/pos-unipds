@@ -1,0 +1,1 @@
+curl -v POST -d '{"id":9,"nome":"Item 9","descricao":"Item 9.","categoria":"BEBIDAS","preco":2.99}' -H 'Content-Type: application/json' http://localhost:8000/itens-cardapio

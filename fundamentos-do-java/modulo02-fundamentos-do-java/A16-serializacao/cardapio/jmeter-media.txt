@@ -1,0 +1,27 @@
+Performance
+inicial:
+        338 requests
+        20022 ms media
+        252 ms min
+        75383 ms max
+        0.0% erro
+        4.0/sec vazao (throuput) - qtas requisicoes por segundo feitas
+        01 min 25 s
+
+com threads
+        21996 requests
+        250 ms media
+        250 ms min
+        260 ms max
+        0.0% erro
+        356.1/sec vazao
+        1 min
+
+com thread pool
+        11559 requests
+        478 ms media
+        250 ms min
+        503 ms max
+        0.0% erro
+        191.2/sec vazao
+        1 min

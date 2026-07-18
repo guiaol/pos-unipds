@@ -1,0 +1,34 @@
+use cardapio;
+
+show tables;
+
+create table item_cardapio (
+	id bigint PRIMARY KEY AUTO_INCREMENT,
+	nome varchar(100)NOT NULL,
+	descricao varchar(1000),
+	categoria ENUM('ENTRADAS', 'PRATOS_PRINCIPAIS', 'BEBIDAS', 'SOBREMESA') NOT NULL,
+	preco decimal(9, 2) NOT NULL,
+	preco_promocional decimal(9, 2)
+);
+
+SELECT * FROM item_cardapio ic
+
+SELECT COUNT(*) FROM item_cardapio ic
+
+INSERT INTO item_cardapio (nome, descricao, categoria, preco, preco_promocional)
+values('Refresco do Chaves', 'uco de limão que parece tamarindo mas tem gosto de groselha.', 'BEBIDAS', 2.99, NULL);
+
+INSERT INTO item_cardapio (nome, descricao, categoria, preco, preco_promocional) values
+('Sanduíche de Presunto do Chaves', 'Sanduíche de presunto simples, mas feito com muito amor.', 'PRATOS_PRINCIPAIS', 3.50, 2.99)
+
+INSERT INTO item_cardapio (nome, descricao, categoria, preco, preco_promocional) values
+('Torta de frango da Dona Florinda', 'Torta de frango com recheio cremoso e massa crocante.', 'PRATOS_PRINCIPAIS', 12.99, 10.99)
+
+INSERT INTO item_cardapio (nome, descricao, categoria, preco, preco_promocional) values
+('Pipoca do Quico', 'Balde de pipoca preparado com carinho pelo Quico.', 'PRATOS_PRINCIPAIS', 4.99, 3.99)
+
+INSERT INTO item_cardapio (nome, descricao, categoria, preco, preco_promocional) values
+('Água de Jamaica', 'Água aromatizada com hibisco e toque de açúcar.', 'BEBIDAS', 2.50, 2.00);
+
+INSERT INTO item_cardapio (nome, descricao, categoria, preco, preco_promocional) values
+('Churros do Chaves', 'Churros recheados com doce de leite, clássicos e irresistíveis.', 'SOBREMESA', 4.99, 3.99);
